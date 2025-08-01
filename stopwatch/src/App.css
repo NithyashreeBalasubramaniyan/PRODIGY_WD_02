@@ -1,0 +1,84 @@
+/* Reset default */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html, #root {
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Background gradient */
+.app-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #6366f1, #a855f7, #ec4899);
+}
+
+/* Card styling */
+.stopwatch-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px 30px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  color: #fff;
+  width: 90%;
+  max-width: 400px;
+}
+
+/* Heading */
+.stopwatch-card h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+/* Time display */
+.timer-display {
+  font-size: 3rem;
+  font-family: monospace;
+  margin-bottom: 30px;
+  letter-spacing: 3px;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.start {
+  background-color: #22c55e;
+  color: white;
+}
+
+.stop {
+  background-color: #ef4444;
+  color: white;
+}
+
+.reset {
+  background-color: #facc15;
+  color: black;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
